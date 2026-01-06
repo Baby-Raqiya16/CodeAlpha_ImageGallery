@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Image Gallery</h1>
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <div class="gallery">
+    <img src="https://i.pinimg.com/736x/e5/f2/d5/e5f2d5ae8cd185efa6656bc91cf27edd.jpg" alt="Nature" data-category="nature" onclick="openLightbox(this)">
+    <img src="https://i.pinimg.com/736x/33/7e/f4/337ef40385999082098d0e2525ca5876.jpg" alt="City" data-category="city" onclick="openLightbox(this)">
+    <img src="https://i.pinimg.com/736x/78/c0/ca/78c0cac04caa31888465b5b4d710d13e.jpg" alt="Nature" data-category="nature" onclick="openLightbox(this)">
+    <img src="https://i.pinimg.com/736x/9f/46/23/9f4623c32d2fa11c101e928be69a49a6.jpg" alt="City" data-category="city" onclick="openLightbox(this)">
+  </div>
+
+  <div id="lightbox" class="lightbox">
+    <span onclick="closeLightbox()">✖</span>
+    <img id="lightbox-img">
+    <button onclick="prevImage()">⏮️</button>
+    <button onclick="nextImage()">⏭️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
